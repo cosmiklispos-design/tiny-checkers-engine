@@ -96,7 +96,7 @@ def R(b,w,k,s,u,v,a,p,n):
  if len(mv)==1:return mv[0]
  o=list(mv);be=mv[0];T[0]=0;T[1]=0
  for d in range(1,65):
-  T[2]=0 if d==1 else B>>(T[3]//700)
+  T[2]=0 if d==1 else B>>(T[3]//1400)
   al=-M-1;sc=[]
   for m in o:
    nb,nw,nk,ns,na,np,nn=A(b,w,k,s,m,a,p,n)
